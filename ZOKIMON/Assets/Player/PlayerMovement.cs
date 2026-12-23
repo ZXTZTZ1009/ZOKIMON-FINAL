@@ -5,7 +5,7 @@ public class PlayerMovement : MonoBehaviour
 {
     public CharacterController controller;
 
-    public float walk = 5f;
+    public float walk = 3f;
     public float sprint = 1.5f;
     private float speed;
     public float gravity = -9.81f;
@@ -29,8 +29,8 @@ public class PlayerMovement : MonoBehaviour
         }
 
         Keyboard kb = Keyboard.current;
-        float x = (kb.dKey.isPressed ? 1f : 0f) - (kb.aKey.isPressed ? 1f : 0f);
-        float z = (kb.wKey.isPressed ? 1f : 0f) - (kb.sKey.isPressed ? 1f : 0f);
+        float x = (kb.dKey.isPressed ? walk : 0f) - (kb.aKey.isPressed ? walk : 0f);
+        float z = (kb.wKey.isPressed ? walk : 0f) - (kb.sKey.isPressed ? walk : 0f);
 
         Vector3 move = transform.right * x + transform.forward * z;
 
