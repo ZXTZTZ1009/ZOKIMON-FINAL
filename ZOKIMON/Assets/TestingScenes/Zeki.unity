@@ -251,27 +251,6 @@ Transform:
   - {fileID: 2048203259}
   m_Father: {fileID: 1263210220}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &246138416
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132149266185084}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.3454652, y: 1.1667769, z: 1.2081928}
-  m_Center: {x: -0.012162924, y: 0.5691618, z: -0.0053577423}
 --- !u!54 &246138417
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -500,7 +479,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 26.991467
+  field of view: 60
   orthographic: 0
   orthographic size: 5
   m_Depth: 0
@@ -579,8 +558,8 @@ Transform:
   m_GameObject: {fileID: 1115997008}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -0.6155758, y: -0.04416728, z: -0.38517237}
-  m_LocalScale: {x: 100, y: 100, z: 100}
+  m_LocalPosition: {x: -2.1510003, y: -0.04416728, z: -0.0032507}
+  m_LocalScale: {x: 0.8439511, y: 0.8439511, z: 0.8439511}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 224441637}
@@ -887,8 +866,8 @@ Transform:
   m_GameObject: {fileID: 1609088490}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -0.6155758, y: -0.04416728, z: 0.38517237}
-  m_LocalScale: {x: 100, y: 100, z: 100}
+  m_LocalPosition: {x: -2.151, y: -0.04416728, z: 0.0032507}
+  m_LocalScale: {x: 0.8439511, y: 0.8439511, z: 0.8439511}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 224441637}
@@ -957,13 +936,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1909274501}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 0.6706424, y: -0.04416728, z: 0.38517237}
-  m_LocalScale: {x: 100, y: 100, z: 100}
+  m_LocalRotation: {x: -0.58747524, y: -0.393539, z: -0.3935391, w: 0.5874751}
+  m_LocalPosition: {x: 0.9330001, y: -0.04416728, z: 0.003250599}
+  m_LocalScale: {x: 0.8439511, y: 0.8439511, z: 0.8439511}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 224441637}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: -67.635}
 --- !u!146 &1909274503
 WheelCollider:
   m_ObjectHideFlags: 0
@@ -1029,8 +1008,8 @@ Transform:
   m_GameObject: {fileID: 2048203258}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 0.6706424, y: -0.04416728, z: -0.38517237}
-  m_LocalScale: {x: 100, y: 100, z: 100}
+  m_LocalPosition: {x: -2.1401443, y: -0.04416728, z: -0.0032507}
+  m_LocalScale: {x: 0.8439511, y: 0.8439511, z: 0.8439511}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 224441637}
@@ -1239,7 +1218,6 @@ GameObject:
   m_Component:
   - component: {fileID: 543450653454148038}
   - component: {fileID: 246138417}
-  - component: {fileID: 246138416}
   - component: {fileID: 919132149266185085}
   m_Layer: 0
   m_Name: BradleyMobile
