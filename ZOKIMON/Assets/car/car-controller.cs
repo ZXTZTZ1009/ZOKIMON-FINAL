@@ -1,6 +1,8 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using System;
 using System.Collections.Generic;
+using UnityEngine.UIElements;
 
 public class CarController : MonoBehaviour
 {
@@ -26,7 +28,8 @@ public class CarController : MonoBehaviour
         public Axel axel;
     }
 
-    public ControlMode control;
+    private Keyboard kb = Keyboard.current;
+
 
     public float maxAcceleration = 30.0f;
     public float brakeAcceleration = 50.0f;
@@ -42,6 +45,7 @@ public class CarController : MonoBehaviour
     float steerInput;
 
     private Rigidbody carRb;
+
    
 
     void Start()
@@ -78,11 +82,8 @@ public class CarController : MonoBehaviour
 
     void GetInputs()
     {
-        if (control == ControlMode.Keyboard)
-        {
-            moveInput = Input.GetAxis("Vertical");
-            steerInput = Input.GetAxis("Horizontal");
-        }
+        float steerInput = (kb.dKey.isPressed ? 1f : 0f) - (kb.aKey.isPressed ? 1f : 0f);
+        float moveInput = (kb.wKey.isPressed ? 1f : 0f) - (kb.sKey.isPressed ? 1f : 0f);
     }
 
     void Move()
@@ -107,7 +108,7 @@ public class CarController : MonoBehaviour
 
     void Brake()
     {
-        bool isBraking = Input.GetKey(KeyCode.Space) || moveInput == 0;
+        bool isBraking = kb.spaceKey.isPressed || moveInput == 0;
 
         foreach (var wheel in wheels)
         {
@@ -134,7 +135,7 @@ public class CarController : MonoBehaviour
             if (wheel.wheelEffectObj == null || wheel.smokeParticle == null) continue;
 
             var trail = wheel.wheelEffectObj.GetComponentInChildren<TrailRenderer>();
-            if (Input.GetKey(KeyCode.Space) && wheel.axel == Axel.Rear && wheel.wheelCollider.isGrounded && carRb.linearVelocity.magnitude >= 10.0f)
+            if (kb.spaceKey.isPressed && wheel.axel == Axel.Rear && wheel.wheelCollider.isGrounded && carRb.linearVelocity.magnitude >= 10.0f)
             {
                 if (trail != null) trail.emitting = true;
                 wheel.smokeParticle.Emit(1);
